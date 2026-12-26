@@ -1,0 +1,109 @@
+== Table I: datasets
+KADID10K refs 81 dist 10125 contents 81 test contents 16 val contents 8 train contents 57 K-ref pairs 12000 all-ref pairs 252000
+TID2013 refs 25 dist 3000 contents 25 test contents 5 val contents 2 train contents 18 K-ref pairs 3600 all-ref pairs 72600
+PIPAL refs 200 dist 23200 contents 200 test contents 40 val contents 20 train contents 140 K-ref pairs 27840 all-ref pairs 542880
+CSIQ refs 30 dist 866 contents 30 test contents 30 val contents 0 train contents 0 K-ref pairs 5196 all-ref pairs 25868
+LIVE refs 29 dist 779 contents 29 test contents 29 val contents 0 train contents 0 K-ref pairs 4674 all-ref pairs 21720
+SRIQA refs 100 dist 1000 contents 100 test contents 100 val contents 0 train contents 0 K-ref pairs 12100 all-ref pairs 12100
+total K-ref pairs 65410 all-ref 927168
+== Table II: std_srcc/swap_srcc per dataset (+avg)
+psnr                       0.660 0.542 0.679 0.576 0.404 0.115 0.809 0.647 0.874 0.566 0.078 -0.577 0.584 0.312
+ssim                       0.604 0.514 0.623 0.539 0.522 0.151 0.837 0.612 0.910 0.501 0.064 -0.559 0.593 0.293
+ms_ssim                    0.819 0.704 0.826 0.768 0.565 0.237 0.913 0.761 0.951 0.663 0.040 -0.545 0.686 0.431
+fsim                       0.848 0.726 0.881 0.768 0.605 0.235 0.931 0.736 0.965 0.673 0.080 -0.477 0.718 0.443
+vsi                        0.874 0.746 0.913 0.769 0.558 0.189 0.940 0.726 0.949 0.645 0.095 -0.478 0.721 0.433
+vif                        0.661 0.650 0.721 0.709 0.576 0.347 0.919 0.813 0.964 0.689 0.086 -0.503 0.654 0.451
+lpips                      0.817 0.672 0.756 0.621 0.631 0.330 0.923 0.662 0.924 0.544 0.362 0.059 0.736 0.481
+dists                      0.796 0.669 0.729 0.583 0.596 0.274 0.930 0.659 0.947 0.524 0.432 0.172 0.738 0.480
+topiq_fr                   0.986 0.809 0.936 0.735 0.730 0.435 0.967 0.725 0.976 0.657 0.328 -0.028 0.821 0.556
+ckdn                       0.480 0.536 0.585 0.645 0.735 0.737 0.624 0.643 0.674 0.682 0.025 -0.071 0.520 0.529
+afine_F                    0.912 0.216 0.900 0.207 0.680 0.155 0.936 0.313 0.950 0.191 0.421 0.005 0.800 0.181
+A-FINE                     0.902 0.927 0.900 0.932 0.676 0.782 0.924 0.931 0.949 0.954 0.574 0.736 0.821 0.877
+A-FINE N                   0.859 0.924 0.853 0.930 0.479 0.781 0.720 0.924 0.830 0.947 0.331 0.753 0.679 0.877
+NR:clipiqa+                0.671 0.741 0.707 0.770 0.413 0.509 0.719 0.891 0.861 0.910 0.606 0.739 0.663 0.760
+NR:musiq                   0.574 0.616 0.645 0.641 0.462 0.567 0.710 0.815 0.880 0.900 0.497 0.728 0.628 0.711
+NR:topiq_nr                0.524 0.559 0.535 0.542 0.473 0.564 0.748 0.820 0.839 0.843 0.581 0.693 0.617 0.670
+NR:liqe_mix                0.946 0.952 0.888 0.900 0.507 0.586 0.963 0.974 0.985 0.981 0.562 0.701 0.808 0.849
+DAF[psnr]                  0.813 0.918 0.853 0.922 0.532 0.764 0.935 0.923 0.922 0.939 0.508 0.667 0.760 0.855
+DAF[ssim]                  0.754 0.899 0.819 0.913 0.591 0.762 0.922 0.915 0.933 0.937 0.517 0.649 0.756 0.846
+DAF[ms_ssim]               0.862 0.923 0.887 0.931 0.622 0.769 0.945 0.928 0.953 0.947 0.519 0.646 0.798 0.857
+DAF[fsim]                  0.877 0.926 0.902 0.936 0.644 0.745 0.941 0.923 0.960 0.949 0.480 0.573 0.801 0.842
+DAF[vsi]                   0.892 0.930 0.911 0.936 0.613 0.743 0.947 0.922 0.951 0.945 0.482 0.581 0.799 0.843
+DAF[vif]                   0.792 0.907 0.860 0.926 0.625 0.773 0.934 0.930 0.962 0.952 0.555 0.666 0.788 0.859
+DAF[lpips]                 0.849 0.909 0.834 0.912 0.660 0.742 0.935 0.902 0.939 0.924 0.589 0.608 0.801 0.833
+DAF[dists]                 0.841 0.917 0.835 0.922 0.622 0.764 0.939 0.922 0.950 0.945 0.608 0.711 0.799 0.863
+DAF[topiq_fr]              0.982 0.943 0.941 0.935 0.729 0.766 0.968 0.930 0.976 0.953 0.558 0.657 0.859 0.864
+DAF[ckdn]                  0.759 0.898 0.792 0.921 0.710 0.793 0.887 0.924 0.888 0.928 0.487 0.674 0.754 0.856
+DAF[afine_F]               0.908 0.927 0.907 0.932 0.674 0.783 0.932 0.932 0.951 0.954 0.571 0.734 0.824 0.877
+DAF[topiq_fr|clipiqa+]     nan 0.864 nan 0.842 nan 0.549 nan 0.866 nan 0.878 0.583 0.480 0.583 0.746
+DAF[topiq_fr|musiq]        nan 0.837 nan 0.801 nan 0.629 nan 0.856 nan 0.892 0.548 0.401 0.548 0.736
+DAF[topiq_fr|topiq_nr]     nan 0.800 nan 0.745 nan 0.599 nan 0.845 nan 0.856 0.602 0.509 0.602 0.726
+DAF[lpips|musiq]           nan 0.733 nan 0.714 nan 0.577 nan 0.831 nan 0.867 0.555 0.416 0.555 0.690
+DAF[psnr|musiq]            nan 0.731 nan 0.713 nan 0.603 nan 0.883 nan 0.913 0.489 0.577 0.489 0.737
+== std PLCC / acc, swap acc, srcc_low
+psnr             plcc 0.666 0.671 0.409 0.828 0.869 0.389 0.639 | std_acc 0.753 0.748 0.701 0.826 0.899 0.347 0.713 | swap_low 0.402 0.458 -0.137 0.491 0.187 -0.746 0.109
+lpips            plcc 0.816 0.778 0.639 0.920 0.917 0.445 0.753 | std_acc 0.824 0.794 0.768 0.894 0.890 0.692 0.810 | swap_low 0.543 0.486 0.061 0.379 0.157 -0.550 0.179
+dists            plcc 0.798 0.768 0.609 0.938 0.944 0.473 0.755 | std_acc 0.819 0.781 0.749 0.903 0.912 0.724 0.815 | swap_low 0.512 0.426 -0.002 0.347 0.080 -0.469 0.149
+topiq_fr         plcc 0.987 0.938 0.759 0.970 0.974 0.440 0.845 | std_acc 0.951 0.899 0.804 0.937 0.947 0.670 0.868 | swap_low 0.623 0.544 0.162 0.443 0.255 -0.611 0.236
+A-FINE           plcc 0.894 0.876 0.700 0.922 0.932 0.577 0.817 | std_acc 0.890 0.885 0.807 0.903 0.923 0.824 0.872 | swap_low 0.924 0.930 0.775 0.925 0.948 0.712 0.869
+DAF[lpips]       plcc 0.852 0.837 0.673 0.936 0.929 0.590 0.803 | std_acc 0.848 0.845 0.793 0.903 0.907 0.840 0.856 | swap_low 0.918 0.924 0.720 0.872 0.926 0.417 0.796
+DAF[dists]       plcc 0.841 0.833 0.635 0.942 0.940 0.610 0.800 | std_acc 0.850 0.849 0.784 0.910 0.917 0.847 0.859 | swap_low 0.923 0.927 0.756 0.900 0.940 0.616 0.844
+DAF[topiq_fr]    plcc 0.984 0.939 0.758 0.948 0.968 0.560 0.860 | std_acc 0.948 0.904 0.807 0.938 0.947 0.833 0.896 | swap_low 0.924 0.930 0.760 0.908 0.944 0.589 0.842
+== Table IV: category accuracies (avg over datasets)
+psnr             acc_both_better=0.534 acc_both_worse=0.637 acc_straddle=0.667 acc_vs_ref=0.494 std_acc=0.713 swap_acc=0.614
+lpips            acc_both_better=0.541 acc_both_worse=0.763 acc_straddle=0.772 acc_vs_ref=0.494 std_acc=0.810 swap_acc=0.682
+topiq_fr         acc_both_better=0.534 acc_both_worse=0.839 acc_straddle=0.829 acc_vs_ref=0.497 std_acc=0.868 swap_acc=0.724
+A-FINE           acc_both_better=0.804 acc_both_worse=0.845 acc_straddle=0.944 acc_vs_ref=0.853 std_acc=0.872 swap_acc=0.865
+A-FINE N         acc_both_better=0.807 acc_both_worse=0.831 acc_straddle=0.945 acc_vs_ref=0.861 std_acc=0.863 swap_acc=0.863
+DAF[lpips]       acc_both_better=0.784 acc_both_worse=0.823 acc_straddle=0.931 acc_vs_ref=0.742 std_acc=0.856 swap_acc=0.840
+DAF[dists]       acc_both_better=0.797 acc_both_worse=0.835 acc_straddle=0.941 acc_vs_ref=0.823 std_acc=0.859 swap_acc=0.856
+DAF[topiq_fr]    acc_both_better=0.800 acc_both_worse=0.857 acc_straddle=0.939 acc_vs_ref=0.797 std_acc=0.896 swap_acc=0.862
+== learned heads on frozen A-FINE features (mean over 3 seeds, avg over datasets)
+afine            std_srcc=0.8209 std_acc=0.8721 swap_srcc=0.8771 swap_acc=0.8654 seed-std(swap)=nan
+afine_rt         std_srcc=0.8196 std_acc=0.8703 swap_srcc=0.8772 swap_acc=0.8650 seed-std(swap)=0.0003
+nr_only          std_srcc=0.6649 std_acc=0.8647 swap_srcc=0.8764 swap_acc=0.8647 seed-std(swap)=0.0004
+ours             std_srcc=0.7729 std_acc=0.8653 swap_srcc=0.8760 swap_acc=0.8647 seed-std(swap)=0.0023
+ours_no_dir      std_srcc=0.7723 std_acc=0.8658 swap_srcc=0.8760 swap_acc=0.8646 seed-std(swap)=0.0013
+ours_no_pairdir  std_srcc=0.7860 std_acc=0.8644 swap_srcc=0.8754 swap_acc=0.8643 seed-std(swap)=0.0017
+ours_no_gate     std_srcc=0.7935 std_acc=0.8649 swap_srcc=0.8755 swap_acc=0.8644 seed-std(swap)=0.0008
+ours_no_res      std_srcc=0.7873 std_acc=0.8607 swap_srcc=0.8721 swap_acc=0.8610 seed-std(swap)=0.0041
+ours_noswap      std_srcc=0.7779 std_acc=0.8644 swap_srcc=0.8732 swap_acc=0.8633 seed-std(swap)=0.0011
+== A-FINE reproduction (std_acc, %)
+KADID10K 89.0
+TID2013 88.5
+PIPAL 80.7
+CSIQ 90.3
+LIVE 92.3
+SRIQA 82.4
+{'DAF[psnr]': {'val_objective': 0.7713054047655438, 'kappa': 2, 'gamma': 0.25}, 'DAF[ssim]': {'val_objective': 0.7501831902646381, 'kappa': 2, 'gamma': 0.25}, 'DAF[ms_ssim]': {'val_objective': 0.7974250830630171, 'kappa': 2, 'gamma': 0.25}, 'DAF[vif]': {'val_objective': 0.7830386265196849, 'kappa': 2, 'gamma': 0.25}, 'DAF[fsim]': {'val_objective': 0.8077296122465324, 'kappa': 2, 'gamma': 0.5}, 'DAF[vsi]': {'val_objective': 0.8116358070695263, 'kappa': 2, 'gamma': 0.5}, 'DAF[lpips]': {'val_objective': 0.778840166466852, 'kappa': 2, 'gamma': 0.5}, 'DAF[dists]': {'val_objective': 0.7841905276517314, 'kappa': 2, 'gamma': 0.25}, 'DAF[topiq_fr]': {'val_objective': 0.8656979965327068, 'kappa': 16, 'gamma': 2}, 'DAF[ckdn]': {'val_objective': 0.7746452105871624, 'kappa': 2, 'gamma': 0.25}, 'DAF[afine_F]': {'val_objective': 0.8298677471640882, 'kappa': 8, 'gamma': 0.25}, 'DAF[psnr|clipiqa+]': {'val_objective': 0.6727422157989603, 'kappa': 2, 'gamma': 0.5}, 'DAF[lpips|clipiqa+]': {'val_objective': 0.6858871012450631, 'kappa': 4, 'gamma': 4}, 'DAF[topiq_fr|clipiqa+]': {'val_objective': 0.795109005290693, 'kappa': 2, 'gamma': 4}, 'DAF[psnr|musiq]': {'val_objective': 0.6965319569470237, 'kappa': 2, 'gamma': 0.5}, 'DAF[lpips|musiq]': {'val_objective': 0.6974979041781731, 'kappa': 2, 'gamma': 2}, 'DAF[topiq_fr|musiq]': {'val_objective': 0.8144984534305407, 'kappa': 2, 'gamma': 2}, 'DAF[psnr|topiq_nr]': {'val_objective': 0.6245152419124971, 'kappa': 2, 'gamma': 2}, 'DAF[lpips|topiq_nr]': {'val_objective': 0.6522438750065503, 'kappa': 2, 'gamma': 4}, 'DAF[topiq_fr|topiq_nr]': {'val_objective': 0.7834870541805667, 'kappa': 2, 'gamma': 4}}
+     dataset         method  swap_srcc_diff   ci_lo   ci_hi
+0       CSIQ  DAF[topiq_fr]         -0.0012 -0.0072  0.0055
+1       CSIQ     DAF[dists]         -0.0099 -0.0169 -0.0024
+2       CSIQ     DAF[lpips]         -0.0291 -0.0390 -0.0183
+3       CSIQ   DAF[afine_F]          0.0007 -0.0001  0.0015
+4       CSIQ       topiq_fr         -0.2060 -0.2307 -0.1810
+5   KADID10K  DAF[topiq_fr]          0.0160  0.0111  0.0214
+6   KADID10K     DAF[dists]         -0.0097 -0.0119 -0.0074
+7   KADID10K     DAF[lpips]         -0.0177 -0.0240 -0.0119
+8   KADID10K   DAF[afine_F]          0.0003  0.0001  0.0006
+9   KADID10K       topiq_fr         -0.1176 -0.1459 -0.0894
+10      LIVE  DAF[topiq_fr]         -0.0009 -0.0036  0.0019
+11      LIVE     DAF[dists]         -0.0090 -0.0118 -0.0061
+12      LIVE     DAF[lpips]         -0.0295 -0.0348 -0.0243
+13      LIVE   DAF[afine_F]          0.0004 -0.0006  0.0012
+14      LIVE       topiq_fr         -0.2970 -0.3250 -0.2713
+15     PIPAL  DAF[topiq_fr]         -0.0159 -0.0205 -0.0112
+16     PIPAL     DAF[dists]         -0.0176 -0.0217 -0.0137
+17     PIPAL     DAF[lpips]         -0.0399 -0.0533 -0.0290
+18     PIPAL   DAF[afine_F]          0.0014 -0.0000  0.0034
+19     PIPAL       topiq_fr         -0.3467 -0.3893 -0.3065
+20     SRIQA  DAF[topiq_fr]         -0.0791 -0.0928 -0.0669
+21     SRIQA     DAF[dists]         -0.0257 -0.0345 -0.0168
+22     SRIQA     DAF[lpips]         -0.1280 -0.1451 -0.1118
+23     SRIQA   DAF[afine_F]         -0.0026 -0.0046 -0.0005
+24     SRIQA       topiq_fr         -0.7640 -0.8087 -0.7193
+25   TID2013  DAF[topiq_fr]          0.0026 -0.0001  0.0053
+26   TID2013     DAF[dists]         -0.0102 -0.0142 -0.0062
+27   TID2013     DAF[lpips]         -0.0196 -0.0243 -0.0162
+28   TID2013   DAF[afine_F]          0.0002 -0.0005  0.0006
+29   TID2013       topiq_fr         -0.1972 -0.2334 -0.1610

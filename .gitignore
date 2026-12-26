@@ -1,1 +1,24 @@
-fix_notebook.py
+# Environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Large local data, cached features, and archives
+data_local/
+meta/
+ext/
+*.zip
+*.tar
+*.tgz
+runs/run2/cache/
+runs/run2/results/preds_allref.parquet
+runs/run2/results/groups_allref.csv
+runs/run2/results/ours_parts_allref.parquet
+runs/run2/results/*.pt
+runs/run3/results_val/tmp_*.csv
+
+# OS / editor files
+.DS_Store
+Thumbs.db

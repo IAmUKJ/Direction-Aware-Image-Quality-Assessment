@@ -1,0 +1,26 @@
+{
+ "KADID10K": {
+  "psnr_std_srcc_testsplit": 0.6599548456400344,
+  "literature_full": 0.676
+ },
+ "TID2013": {
+  "psnr_std_srcc_testsplit": 0.679379255890061,
+  "literature_full": 0.687
+ },
+ "PIPAL": {
+  "psnr_std_srcc_testsplit": 0.4035102924355287,
+  "literature_full": null
+ },
+ "CSIQ": {
+  "psnr_std_srcc_testsplit": 0.8086909105297525,
+  "literature_full": 0.809
+ },
+ "LIVE": {
+  "psnr_std_srcc_testsplit": 0.8737525313324537,
+  "literature_full": 0.873
+ },
+ "SRIQA": {
+  "psnr_std_srcc_testsplit": 0.07810375369721094,
+  "literature_full": null
+ }
+}
