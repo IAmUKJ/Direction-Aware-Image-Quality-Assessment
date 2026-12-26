@@ -1,0 +1,56 @@
+{
+ "CSIQ": {
+  "refs": 30,
+  "distorted": 866,
+  "contents": 30,
+  "splits": {
+   "test": 30
+  }
+ },
+ "KADID10K": {
+  "refs": 81,
+  "distorted": 10125,
+  "contents": 81,
+  "splits": {
+   "train": 57,
+   "test": 16,
+   "validation": 8
+  }
+ },
+ "LIVE": {
+  "refs": 29,
+  "distorted": 779,
+  "contents": 29,
+  "splits": {
+   "test": 29
+  }
+ },
+ "PIPAL": {
+  "refs": 200,
+  "distorted": 23200,
+  "contents": 200,
+  "splits": {
+   "train": 140,
+   "test": 40,
+   "validation": 20
+  }
+ },
+ "SRIQA": {
+  "refs": 100,
+  "distorted": 1000,
+  "contents": 100,
+  "splits": {
+   "test": 100
+  }
+ },
+ "TID2013": {
+  "refs": 25,
+  "distorted": 3000,
+  "contents": 25,
+  "splits": {
+   "train": 18,
+   "test": 5,
+   "validation": 2
+  }
+ }
+}

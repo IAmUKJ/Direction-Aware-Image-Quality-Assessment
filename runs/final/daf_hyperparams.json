@@ -1,0 +1,102 @@
+{
+ "DAF[psnr]": {
+  "val_objective": 0.7713054047655438,
+  "kappa": 2,
+  "gamma": 0.25
+ },
+ "DAF[ssim]": {
+  "val_objective": 0.7501831902646381,
+  "kappa": 2,
+  "gamma": 0.25
+ },
+ "DAF[ms_ssim]": {
+  "val_objective": 0.7974250830630171,
+  "kappa": 2,
+  "gamma": 0.25
+ },
+ "DAF[vif]": {
+  "val_objective": 0.7830386265196849,
+  "kappa": 2,
+  "gamma": 0.25
+ },
+ "DAF[fsim]": {
+  "val_objective": 0.8077296122465324,
+  "kappa": 2,
+  "gamma": 0.5
+ },
+ "DAF[vsi]": {
+  "val_objective": 0.8116358070695263,
+  "kappa": 2,
+  "gamma": 0.5
+ },
+ "DAF[lpips]": {
+  "val_objective": 0.778840166466852,
+  "kappa": 2,
+  "gamma": 0.5
+ },
+ "DAF[dists]": {
+  "val_objective": 0.7841905276517314,
+  "kappa": 2,
+  "gamma": 0.25
+ },
+ "DAF[topiq_fr]": {
+  "val_objective": 0.8656979965327068,
+  "kappa": 16,
+  "gamma": 2
+ },
+ "DAF[ckdn]": {
+  "val_objective": 0.7746452105871624,
+  "kappa": 2,
+  "gamma": 0.25
+ },
+ "DAF[afine_F]": {
+  "val_objective": 0.8298677471640882,
+  "kappa": 8,
+  "gamma": 0.25
+ },
+ "DAF[psnr|clipiqa+]": {
+  "val_objective": 0.6727422157989603,
+  "kappa": 2,
+  "gamma": 0.5
+ },
+ "DAF[lpips|clipiqa+]": {
+  "val_objective": 0.6858871012450631,
+  "kappa": 4,
+  "gamma": 4
+ },
+ "DAF[topiq_fr|clipiqa+]": {
+  "val_objective": 0.795109005290693,
+  "kappa": 2,
+  "gamma": 4
+ },
+ "DAF[psnr|musiq]": {
+  "val_objective": 0.6965319569470237,
+  "kappa": 2,
+  "gamma": 0.5
+ },
+ "DAF[lpips|musiq]": {
+  "val_objective": 0.6974979041781731,
+  "kappa": 2,
+  "gamma": 2
+ },
+ "DAF[topiq_fr|musiq]": {
+  "val_objective": 0.8144984534305407,
+  "kappa": 2,
+  "gamma": 2
+ },
+ "DAF[psnr|topiq_nr]": {
+  "val_objective": 0.6245152419124971,
+  "kappa": 2,
+  "gamma": 2
+ },
+ "DAF[lpips|topiq_nr]": {
+  "val_objective": 0.6522438750065503,
+  "kappa": 2,
+  "gamma": 4
+ },
+ "DAF[topiq_fr|topiq_nr]": {
+  "val_objective": 0.7834870541805667,
+  "kappa": 2,
+  "gamma": 4
+ }
+}

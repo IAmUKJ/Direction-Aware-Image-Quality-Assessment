@@ -1,0 +1,10 @@
+torch>=2.1
+torchvision
+pyiqa==0.1.16
+numpy
+pandas
+pyarrow
+scipy
+matplotlib
+Pillow
+huggingface_hub
